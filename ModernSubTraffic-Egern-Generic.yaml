@@ -1,0 +1,66 @@
+name: "订阅流量监控"
+description: "Egern Generic 小组件版订阅流量监控，支持小/中/大组件自动显示 1/2/3 条订阅"
+env_schema:
+  url1:
+    name: 订阅链接 1
+    description: 第一个机场订阅链接
+    default_value: ""
+  name1:
+    name: 名称 1
+    description: 第一个订阅显示名称
+    default_value: "Sub 1"
+  protocol1:
+    name: 协议 1
+    description: 第一个订阅的协议/类型显示文字
+    default_value: "AnyTLS"
+  reset1:
+    name: 重置日 1
+    description: 月流量重置日期，留空则优先显示到期时间
+    default_value: ""
+  url2:
+    name: 订阅链接 2
+    description: 第二个机场订阅链接
+    default_value: ""
+  name2:
+    name: 名称 2
+    description: 第二个订阅显示名称
+    default_value: "Sub 2"
+  protocol2:
+    name: 协议 2
+    description: 第二个订阅的协议/类型显示文字
+    default_value: "Mixed"
+  reset2:
+    name: 重置日 2
+    description: 月流量重置日期，留空则优先显示到期时间
+    default_value: ""
+  url3:
+    name: 订阅链接 3
+    description: 第三个机场订阅链接
+    default_value: ""
+  name3:
+    name: 名称 3
+    description: 第三个订阅显示名称
+    default_value: "Sub 3"
+  protocol3:
+    name: 协议 3
+    description: 第三个订阅的协议/类型显示文字
+    default_value: "Mixed"
+  reset3:
+    name: 重置日 3
+    description: 月流量重置日期，留空则优先显示到期时间
+    default_value: ""
+  show:
+    name: 显示顺序
+    description: 可填 0,1 或 Sub 1,Sub 2；留空按顺序显示
+    default_value: ""
+  refreshMinutes:
+    name: 刷新间隔
+    description: 小组件建议刷新间隔，单位分钟
+    default_value: "15"
+scriptings:
+  - generic:
+      name: 订阅流量监控
+      script_url: https://raw.githubusercontent.com/yourname/egern-scripts/main/ModernSubTraffic-Egern-Generic.js
+widgets:
+  - name: 订阅流量监控
+    script_name: 订阅流量监控
